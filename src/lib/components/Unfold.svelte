@@ -211,12 +211,20 @@
 		translate: -50% 0;
 		font-family: var(--font-mono);
 		font-size: 11px;
+		letter-spacing: 0.04em;
 		white-space: nowrap;
-		color: var(--muted);
+		color: color-mix(in srgb, var(--ink) 72%, var(--muted));
+		/* Soft extruded type — stacked offsets catch light and cast depth. */
+		text-shadow:
+			0.5px 0.5px 0 color-mix(in srgb, var(--ink) 22%, transparent),
+			1px 1px 0 color-mix(in srgb, var(--ink) 16%, transparent),
+			1.5px 1.5px 0 color-mix(in srgb, var(--ink) 11%, transparent),
+			2px 2px 0 color-mix(in srgb, var(--ink) 7%, transparent),
+			2.5px 3px 6px rgb(0 0 0 / 0.28);
 	}
 
 	.who span {
-		color: var(--faint);
+		color: color-mix(in srgb, var(--faint) 80%, var(--ink));
 	}
 
 	.paper {

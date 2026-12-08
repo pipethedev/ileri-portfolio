@@ -242,10 +242,10 @@
 				<Sticker art="go" rotate={-8} delay={140} depth={0.1} class="-top-9 right-14" />
 				<Sticker art="ts" rotate={9} delay={240} depth={-0.06} class="-top-5 right-0" />
 			</div>
-			<dl use:reveal class="stagger">
+			<dl use:reveal class="stagger stack-list">
 				{#each data.content.stack as group, i (group._key)}
 					<div
-						class="stagger-item grid grid-cols-1 gap-x-4 gap-y-2 border-t border-line py-3.5 last:border-b sm:grid-cols-[9.25rem_1fr]"
+						class="stack-row stagger-item grid grid-cols-1 gap-x-4 gap-y-2 py-3.5 sm:grid-cols-[9.25rem_1fr]"
 						style="--i: {i}"
 					>
 						<dt class="pt-1 text-muted">{group.label}</dt>
@@ -586,6 +586,34 @@
 		border-radius: 4px;
 		font: inherit;
 		color: var(--ink);
+	}
+
+	/* Thick, spaced dashes instead of hairline rules between stack rows. */
+	.stack-row {
+		position: relative;
+	}
+
+	.stack-row::before,
+	.stack-list > .stack-row:last-child::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		right: 0;
+		height: 2.5px;
+		background: repeating-linear-gradient(
+			to right,
+			var(--line) 0 11px,
+			transparent 11px 22px
+		);
+		pointer-events: none;
+	}
+
+	.stack-row::before {
+		top: 0;
+	}
+
+	.stack-list > .stack-row:last-child::after {
+		bottom: 0;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
