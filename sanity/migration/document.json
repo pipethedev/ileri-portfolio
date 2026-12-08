@@ -425,8 +425,8 @@
   },
   "seo": {
     "_type": "portfolioSeo",
-    "title": "Ileri · Software engineer",
-    "description": "Ileri is a software engineer in Lagos who builds products end to end."
+    "title": "Ileri · Software engineer in Lagos",
+    "description": "Ileri is a software engineer in Lagos who builds cloud platforms, trading engines, and banking systems end to end — mostly in Go and TypeScript."
   },
   "_id": "portfolio",
   "squad": [

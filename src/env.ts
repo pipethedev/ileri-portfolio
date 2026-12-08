@@ -19,5 +19,17 @@ export const variables = defineEnvVars({
 		static: true,
 		schema: (value) => Yup.string().required().validateSync(value),
 		description: 'Pinned Sanity API date.'
+	},
+	PUBLIC_SITE_URL: {
+		public: true,
+		static: true,
+		schema: (value) =>
+			Yup.string()
+				.trim()
+				.transform((next) => next || undefined)
+				.url()
+				.optional()
+				.validateSync(value),
+		description: 'Canonical site origin used for SEO, sitemap, and Open Graph URLs.'
 	}
 });

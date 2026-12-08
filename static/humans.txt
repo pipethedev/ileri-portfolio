@@ -1,0 +1,12 @@
+/* TEAM */
+Name: Ileri
+Role: Software engineer
+Location: Lagos, Nigeria
+Site: https://ileri.wtf
+Contact: work@ileri.wtf
+X: @pipe_dev
+
+/* SITE */
+Standards: HTML5, CSS, JavaScript
+Components: SvelteKit, Sanity
+Language: English

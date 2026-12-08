@@ -1,0 +1,25 @@
+{
+	"name": "Ileri · Software engineer",
+	"short_name": "Ileri",
+	"description": "Portfolio of Ileri, a software engineer in Lagos who builds products end to end.",
+	"start_url": "/",
+	"scope": "/",
+	"display": "standalone",
+	"background_color": "#0d0d0b",
+	"theme_color": "#0d0d0b",
+	"lang": "en",
+	"icons": [
+		{
+			"src": "/me/ileri.jpg",
+			"sizes": "320x320",
+			"type": "image/jpeg",
+			"purpose": "any"
+		},
+		{
+			"src": "/og.jpg",
+			"sizes": "1280x720",
+			"type": "image/jpeg",
+			"purpose": "any"
+		}
+	]
+}

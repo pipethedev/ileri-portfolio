@@ -82,18 +82,19 @@
 	const ball = $derived(1 - ramp(flat, 0.06, 0.36));
 	const sheet = $derived(ramp(flat, 0.03, 0.26));
 
-	// The commentary loops for as long as the sheet is flat, and stops when it
-	// starts to close. Browsers refuse
-	// sound until the visitor has clicked, tapped or pressed a key (scrolling
-	// alone does not count), so the first such touch anywhere unlocks it and,
-	// if the sheet is open at that moment, starts it there and then.
+	// The commentary loops while the sheet is flat. Browsers block sound until a
+	// real gesture (scroll does not count), and that permission is fleeting — so
+	// the first pointer/key anywhere primes this element during the gesture;
+	// opening the sheet later can then start playback without another click.
 	const isOpen = $derived(print > 0.6);
 	let audio: HTMLAudioElement | undefined;
+	let primed = false;
 	let waiting = false;
 
-	function shout() {
+	function shout(restart = false) {
 		if (!audio) return;
-		audio.currentTime = 0;
+		if (!audio.paused && !restart) return;
+		if (restart) audio.currentTime = 0;
 		audio.play().then(
 			() => (waiting = false),
 			() => (waiting = true)
@@ -101,25 +102,55 @@
 	}
 
 	$effect(() => {
-		audio = new Audio(content.audio);
-		audio.preload = 'auto';
-		// It keeps going round for as long as the sheet is open.
-		audio.loop = true;
+		const el = new Audio(content.audio);
+		el.preload = 'auto';
+		el.loop = true;
+		audio = el;
 
-		const unlock = () => {
-			if (waiting && untrack(() => isOpen)) shout();
+		const prime = () => {
+			if (!audio) return;
+
+			// Already unlocked: if the sheet is open (or was waiting), play now.
+			if (primed) {
+				if (waiting || untrack(() => isOpen)) shout();
+				return;
+			}
+
+			primed = true;
+			const a = audio;
+			const resume = untrack(() => isOpen);
+
+			// Spend the user gesture on a muted play/pause so later unmuted
+			// playback (when the paper opens) is allowed without another click.
+			a.muted = true;
+			a.play().then(
+				() => {
+					a.pause();
+					a.currentTime = 0;
+					a.muted = false;
+					if (resume || untrack(() => isOpen)) shout(true);
+				},
+				() => {
+					a.muted = false;
+					waiting = true;
+					if (resume || untrack(() => isOpen)) shout(true);
+				}
+			);
 		};
+
 		const events = ['pointerdown', 'keydown', 'touchend'] as const;
-		events.forEach((type) => addEventListener(type, unlock, { passive: true }));
+		const opts: AddEventListenerOptions = { capture: true, passive: true };
+		for (const type of events) window.addEventListener(type, prime, opts);
 
 		return () => {
-			audio?.pause();
-			events.forEach((type) => removeEventListener(type, unlock));
+			el.pause();
+			if (audio === el) audio = undefined;
+			for (const type of events) window.removeEventListener(type, prime, opts);
 		};
 	});
 
 	$effect(() => {
-		if (isOpen) untrack(shout);
+		if (isOpen) untrack(() => shout(true));
 		else audio?.pause();
 	});
 

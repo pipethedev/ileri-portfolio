@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { decode } from '#lib/actions/decode.ts';
 	import { reveal } from '#lib/actions/reveal.ts';
+	import Chess from '#lib/components/Chess.svelte';
 	import Clock from '#lib/components/Clock.svelte';
 	import CopyEmail from '#lib/components/CopyEmail.svelte';
 	import Unfold from '#lib/components/Unfold.svelte';
@@ -13,6 +14,8 @@
 	import WorkList from '#lib/components/WorkList.svelte';
 	import { scroll, trackScroll } from '#lib/scroll.svelte.ts';
 	import type { PageProps } from './$types';
+
+	const CHESS_INVITE = 'https://link.chess.com/friend/LLJ7TW';
 
 	let { data }: PageProps = $props();
 
@@ -77,14 +80,53 @@
 </script>
 
 <svelte:head>
-	<title>{data.content.seo.title}</title>
-	<meta
-		name="description"
-		content={data.content.seo.description}
-	/>
-	<meta property="og:title" content={data.content.seo.title} />
-	<meta property="og:description" content={data.content.seo.description} />
-	<meta property="og:type" content="website" />
+	<title>{data.seo.title}</title>
+	<meta name="description" content={data.seo.description} />
+	<meta name="author" content={data.seo.author} />
+	<meta name="creator" content={data.seo.author} />
+	<meta name="keywords" content={data.seo.keywords.join(', ')} />
+	<meta name="robots" content={data.seo.robots} />
+	<meta name="googlebot" content={data.seo.robots} />
+	<meta name="bingbot" content={data.seo.robots} />
+	<link rel="canonical" href={data.seo.canonical} />
+	<link rel="alternate" hreflang="en" href={data.seo.canonical} />
+	<link rel="alternate" hreflang="x-default" href={data.seo.canonical} />
+
+	<meta property="og:site_name" content={data.seo.author} />
+	<meta property="og:locale" content={data.seo.locale} />
+	<meta property="og:type" content={data.seo.type} />
+	<meta property="og:title" content={data.seo.title} />
+	<meta property="og:description" content={data.seo.description} />
+	<meta property="og:url" content={data.seo.canonical} />
+	<meta property="og:image" content={data.seo.image} />
+	<meta property="og:image:secure_url" content={data.seo.image} />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta property="og:image:width" content="1280" />
+	<meta property="og:image:height" content="720" />
+	<meta property="og:image:alt" content={data.seo.imageAlt} />
+	<meta property="profile:first_name" content={profile.name} />
+	<meta property="profile:username" content={profile.name} />
+
+	<meta name="twitter:card" content={data.seo.twitterCard} />
+	<meta name="twitter:title" content={data.seo.title} />
+	<meta name="twitter:description" content={data.seo.description} />
+	<meta name="twitter:image" content={data.seo.image} />
+	<meta name="twitter:image:alt" content={data.seo.imageAlt} />
+	<meta name="twitter:site" content="@pipe_dev" />
+	<meta name="twitter:creator" content="@pipe_dev" />
+
+	<meta name="application-name" content={data.seo.author} />
+	<meta name="apple-mobile-web-app-title" content={data.seo.author} />
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="geo.region" content="NG" />
+	<meta name="geo.placename" content={profile.location} />
+	<link rel="author" href="/humans.txt" />
+	<link rel="me" href={`mailto:${data.seo.email}`} />
+	{#each data.seo.sameAs as href (href)}
+		<link rel="me" {href} />
+	{/each}
+
+	{@html `<script type="application/ld+json">${JSON.stringify(data.seo.jsonLd).replaceAll('<', '\\u003c')}</script>`}
 </svelte:head>
 
 {#snippet label(text: string, node: string)}
@@ -266,15 +308,20 @@
 				<Sticker art="ball" rotate={10} delay={220} depth={-0.05} class="-top-3 right-0" />
 			</div>
 			<p use:reveal={80} class="reveal max-w-[58ch] text-pretty text-muted">
-				<span class="text-ink">{profile.offClockLead}</span>, {profile.offClock}
+				<a class="chess-lead link" href={CHESS_INVITE} target="_blank" rel="noreferrer me"
+					>{profile.offClockLead}</a
+				>, {profile.offClock}
 				{#if profile.offClockNote}
 					<span class="aside">({profile.offClockNote})</span>
 				{/if}
 			</p>
 
-			<div use:reveal={160} class="reveal relative mt-8 flex items-end gap-5">
-				<Squad players={data.content.squad} />
-				<p class="chels hidden sm:block" aria-hidden="true"><span class="whitespace-pre-line">{copy.squadNote}</span></p>
+			<div use:reveal={120} class="reveal mt-8 flex flex-wrap items-end gap-x-10 gap-y-8">
+				<Chess invite={CHESS_INVITE} />
+				<div class="relative flex items-end gap-5">
+					<Squad players={data.content.squad} />
+					<p class="chels hidden sm:block" aria-hidden="true"><span class="whitespace-pre-line">{copy.squadNote}</span></p>
+				</div>
 			</div>
 		</section>
 
@@ -482,6 +529,11 @@
 
 	:global([data-theme='dark']) .chels {
 		color: #6f9bff;
+	}
+
+	.chess-lead {
+		font-weight: 500;
+		color: var(--ink);
 	}
 
 	.aside {
