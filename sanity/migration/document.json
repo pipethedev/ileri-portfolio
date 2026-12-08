@@ -1,0 +1,464 @@
+{
+  "profile": {
+    "name": "Ileri",
+    "role": "Software engineer",
+    "location": "Lagos",
+    "timeZone": "Africa/Lagos",
+    "timeZoneLabel": "WAT",
+    "utcOffset": 1,
+    "email": "work@ileri.wtf",
+    "photo": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-fb044916909a5d2e7fc1e565163ba9d2d077b1cf-320x320-jpg"
+      }
+    },
+    "headline": "I’m a software engineer who loves building *hard things* and learning about new problems.",
+    "intro": [
+      "Self-taught, six years in. So far that has been a cloud platform, a trading engine and banking systems used by millions of people, mostly in Go and TypeScript. I like owning a problem from the first sketch to the day it is quietly doing its job in production."
+    ],
+    "offClock": "games, football, cooking, and anime.",
+    "offClockNote": "no spoilers, please",
+    "offClockLead": "Chess",
+    "featuredIntro": "Lately that has meant",
+    "_type": "portfolioProfile"
+  },
+  "roles": [
+    {
+      "company": "Brimble",
+      "country": "us",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-4c00edbf59fb5ad213911a7753f7a593fac8c5b2-180x180-png"
+        }
+      },
+      "role": "Co-founder & CTO",
+      "type": "Full-time",
+      "location": "United States · Remote",
+      "url": "https://brimble.io",
+      "summary": "A cloud infrastructure layer for AI agents, and a frontier for local cloud infrastructure in Africa. I co-founded it and lead engineering, from the dashboard and CLI down to the machines.",
+      "diagram": "deploy",
+      "caption": "click a green instance to take it down",
+      "featured": true,
+      "_key": "role-0",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "PiggyVest",
+      "country": "ng",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e403529c1dc686a108ed9b93946f16435b586d7a-800x800-svg"
+        }
+      },
+      "role": "Software Engineer",
+      "type": "Contract",
+      "location": "Nigeria · Remote",
+      "url": "https://piggyvest.com",
+      "summary": "Savings and investing for more than six million people. I work on the core banking systems underneath: the code that moves money and has to get it right every time.",
+      "diagram": "ledger",
+      "caption": "one request, one debit, one credit · however many times you tap",
+      "featured": true,
+      "_key": "role-1",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "Ultramarkets",
+      "country": "sg",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-e8c5a41bedd22fbe76fdc33f8511492f22c33f6f-32x32-png"
+        }
+      },
+      "role": "Founding Engineer",
+      "type": "Full-time",
+      "location": "Singapore · Remote",
+      "url": "https://ultramarkets.xyz",
+      "summary": "Leveraged trading on prediction markets, up to 10× on Polymarket positions. I built the core trading engine: order execution, margin, limit orders and stop-losses.",
+      "diagram": "market",
+      "caption": "simulated prices · drag the leverage and watch the red line",
+      "featured": true,
+      "_key": "role-2",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "Novis A.I",
+      "country": "gb",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-1f683ac1b08cc2f470befccd05fdfa237425c1db-256x256-png"
+        }
+      },
+      "url": "https://www.novis.ai",
+      "role": "Software Engineer",
+      "type": "Contract",
+      "location": "United Kingdom · Remote",
+      "_key": "role-3",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "9jaPay",
+      "country": "gb",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-3742a7f17d358b69564ecd7e23d4c13fbe5adb8b-180x180-png"
+        }
+      },
+      "url": "https://9japay.com",
+      "role": "Software Engineer",
+      "type": "Full-time",
+      "location": "United Kingdom · Hybrid",
+      "_key": "role-4",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "Ebhidhaa",
+      "country": "ng",
+      "role": "Software Engineer",
+      "type": "Full-time",
+      "location": "Nigeria · Remote",
+      "_key": "role-5",
+      "_type": "portfolioRole"
+    },
+    {
+      "company": "AbangoHQ",
+      "country": "ng",
+      "logo": {
+        "_type": "image",
+        "asset": {
+          "_type": "reference",
+          "_ref": "image-baa2ff96667572c0da6aa36cdef9cff964025118-128x127-png"
+        }
+      },
+      "url": "https://www.abangohq.com",
+      "role": "Fullstack Engineer",
+      "type": "Contract",
+      "location": "Nigeria · Remote",
+      "_key": "role-6",
+      "_type": "portfolioRole"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Your infrastructure has a memory problem",
+      "href": "https://www.brimble.io/blog/terraform-provider",
+      "date": "2026-12-01",
+      "summary": "Why we wrote a Terraform provider, and how it keeps deploys from happening when they shouldn’t.",
+      "_key": "posts-0",
+      "_type": "portfolioPost"
+    },
+    {
+      "title": "We Stopped Pretending S3 Was a Disk",
+      "href": "https://www.brimble.io/blog/we-stopped-pretending-s3-was-a-disk",
+      "date": "2026-07-18",
+      "summary": "Three attempts at persistent volumes: GeeseFS, then JuiceFS, then a three-node CephFS cluster.",
+      "_key": "posts-1",
+      "_type": "portfolioPost"
+    },
+    {
+      "title": "Sandboxing on Brimble",
+      "href": "https://www.brimble.io/blog/ai-agent-sandboxes",
+      "date": "2026-07-11",
+      "summary": "Running untrusted, AI-written code safely on bare metal with Nomad, gVisor and a small Go service.",
+      "_key": "posts-2",
+      "_type": "portfolioPost"
+    },
+    {
+      "title": "Your Logs Were Never Ours to Keep",
+      "href": "https://www.brimble.io/blog/log-drains",
+      "date": "2026-07-04",
+      "summary": "Shipping log drains by generating Vector configs instead of building our own pipeline.",
+      "_key": "posts-3",
+      "_type": "portfolioPost"
+    }
+  ],
+  "postsUrl": "https://www.brimble.io/blog",
+  "stack": [
+    {
+      "label": "Languages",
+      "items": [
+        {
+          "name": "Go",
+          "icon": "go",
+          "_key": "tool-0",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript",
+          "_key": "tool-1",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "PHP",
+          "icon": "php",
+          "_key": "tool-2",
+          "_type": "portfolioTool"
+        }
+      ],
+      "_key": "stack-0",
+      "_type": "portfolioStack"
+    },
+    {
+      "label": "Building",
+      "items": [
+        {
+          "name": "React",
+          "icon": "react",
+          "_key": "tool-0",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Next.js",
+          "icon": "nextjs",
+          "_key": "tool-1",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Laravel",
+          "icon": "laravel",
+          "_key": "tool-2",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "graphql",
+          "_key": "tool-3",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "gRPC",
+          "_key": "tool-4",
+          "_type": "portfolioTool"
+        }
+      ],
+      "_key": "stack-1",
+      "_type": "portfolioStack"
+    },
+    {
+      "label": "Data",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql",
+          "_key": "tool-0",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "MySQL",
+          "icon": "mysql",
+          "_key": "tool-1",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "mongodb",
+          "_key": "tool-2",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Redis",
+          "icon": "redis",
+          "_key": "tool-3",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "ClickHouse",
+          "icon": "clickhouse",
+          "_key": "tool-4",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "RabbitMQ",
+          "icon": "rabbitmq",
+          "_key": "tool-5",
+          "_type": "portfolioTool"
+        }
+      ],
+      "_key": "stack-2",
+      "_type": "portfolioStack"
+    },
+    {
+      "label": "Running",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker",
+          "_key": "tool-0",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "kubernetes",
+          "_key": "tool-1",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Nomad",
+          "icon": "nomad",
+          "_key": "tool-2",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Consul",
+          "icon": "consul",
+          "_key": "tool-3",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Vault",
+          "icon": "vault",
+          "_key": "tool-4",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Caddy",
+          "icon": "caddy",
+          "_key": "tool-5",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Linux",
+          "icon": "linux",
+          "_key": "tool-6",
+          "_type": "portfolioTool"
+        }
+      ],
+      "_key": "stack-3",
+      "_type": "portfolioStack"
+    },
+    {
+      "label": "Watching",
+      "items": [
+        {
+          "name": "Prometheus",
+          "icon": "prometheus",
+          "_key": "tool-0",
+          "_type": "portfolioTool"
+        },
+        {
+          "name": "Grafana",
+          "icon": "grafana",
+          "_key": "tool-1",
+          "_type": "portfolioTool"
+        }
+      ],
+      "_key": "stack-4",
+      "_type": "portfolioStack"
+    }
+  ],
+  "links": [
+    {
+      "label": "X",
+      "href": "https://x.com/pipe_dev",
+      "_key": "links-0",
+      "_type": "portfolioLink"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/muritala-david-ab8019189/",
+      "_key": "links-1",
+      "_type": "portfolioLink"
+    },
+    {
+      "label": "Instantfind",
+      "href": "https://instantfind.me/ilerioluwa",
+      "_key": "links-2",
+      "_type": "portfolioLink"
+    }
+  ],
+  "opening": {
+    "_type": "portfolioOpening",
+    "clip": "https://tenor.com/embed/11584880",
+    "clipTitle": "Didier Drogba running and knee sliding",
+    "shout": "Drogbaaa!",
+    "caption": "No. 11, and that knee slide",
+    "hint": "scroll to open",
+    "audio": {
+      "_type": "file",
+      "asset": {
+        "_type": "reference",
+        "_ref": "file-b56cc2c8fdf1d7aa552de5c6315ad6276eb02d69-mp3"
+      }
+    },
+    "paperBall": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-16d958b24f691f2f807fe66c4f9fcfd4fd48d96f-468x468-png"
+      }
+    },
+    "paperSheet": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-c8c59bea9a92c4131d696fe3db62b5823d7d3c1e-1400x1009-jpg"
+      }
+    }
+  },
+  "copy": {
+    "_type": "portfolioCopy",
+    "work": "Work",
+    "writing": "Writing",
+    "stack": "Stack",
+    "offClock": "Off the clock",
+    "contact": "Contact",
+    "allPosts": "all posts",
+    "readPost": "read →",
+    "workNote": "psst, the first\nthree open up",
+    "squadNote": "up the\nChels!",
+    "footerStatus": "All systems normal",
+    "emailLink": "Email",
+    "locationSticker": "LAGOS · NIGERIA · WAT · UTC+1 ·",
+    "spoilersSticker": "no spoilers!"
+  },
+  "seo": {
+    "_type": "portfolioSeo",
+    "title": "Ileri · Software engineer",
+    "description": "Ileri is a software engineer in Lagos who builds products end to end."
+  },
+  "_id": "portfolio",
+  "squad": [
+    {
+      "name": "Palmer",
+      "number": 10,
+      "move": "cold",
+      "label": "Cole Palmer doing his cold celebration",
+      "skin": "#e8c2a0",
+      "hair": "#8f6c48",
+      "_key": "player-0",
+      "_type": "portfolioPlayer"
+    },
+    {
+      "name": "João Pedro",
+      "number": 9,
+      "move": "juggle",
+      "label": "João Pedro juggling a ball from knee to knee",
+      "skin": "#b98660",
+      "hair": "#1c1512",
+      "_key": "player-1",
+      "_type": "portfolioPlayer"
+    },
+    {
+      "name": "Caicedo",
+      "number": 25,
+      "move": "pump",
+      "label": "Moisés Caicedo jumping with both fists in the air",
+      "skin": "#5e3b21",
+      "hair": "#15100d",
+      "_key": "player-2",
+      "_type": "portfolioPlayer"
+    }
+  ]
+}

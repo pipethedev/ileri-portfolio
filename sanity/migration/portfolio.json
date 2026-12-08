@@ -1,0 +1,252 @@
+{
+  "profile": {
+    "name": "Ileri",
+    "role": "Software engineer",
+    "location": "Lagos",
+    "timeZone": "Africa/Lagos",
+    "timeZoneLabel": "WAT",
+    "utcOffset": 1,
+    "email": "work@ileri.wtf",
+    "photo": "/me/ileri.jpg",
+    "headline": "I’m a software engineer who loves building *hard things* and learning about new problems.",
+    "intro": [
+      "Self-taught, six years in. So far that has been a cloud platform, a trading engine and banking systems used by millions of people, mostly in Go and TypeScript. I like owning a problem from the first sketch to the day it is quietly doing its job in production."
+    ],
+    "offClock": "games, football, cooking, and anime.",
+    "offClockNote": "no spoilers, please"
+  },
+  "roles": [
+    {
+      "company": "Brimble",
+      "country": "us",
+      "logo": "/logos/brimble.png",
+      "role": "Co-founder & CTO",
+      "type": "Full-time",
+      "location": "United States · Remote",
+      "url": "https://brimble.io",
+      "summary": "A cloud infrastructure layer for AI agents, and a frontier for local cloud infrastructure in Africa. I co-founded it and lead engineering, from the dashboard and CLI down to the machines.",
+      "diagram": "deploy",
+      "caption": "click a green instance to take it down",
+      "featured": true
+    },
+    {
+      "company": "PiggyVest",
+      "country": "ng",
+      "logo": "/logos/piggyvest.svg",
+      "role": "Software Engineer",
+      "type": "Contract",
+      "location": "Nigeria · Remote",
+      "url": "https://piggyvest.com",
+      "summary": "Savings and investing for more than six million people. I work on the core banking systems underneath: the code that moves money and has to get it right every time.",
+      "diagram": "ledger",
+      "caption": "one request, one debit, one credit · however many times you tap",
+      "featured": true
+    },
+    {
+      "company": "Ultramarkets",
+      "country": "sg",
+      "logo": "/logos/ultramarkets.png",
+      "role": "Founding Engineer",
+      "type": "Full-time",
+      "location": "Singapore · Remote",
+      "url": "https://ultramarkets.xyz",
+      "summary": "Leveraged trading on prediction markets, up to 10× on Polymarket positions. I built the core trading engine: order execution, margin, limit orders and stop-losses.",
+      "diagram": "market",
+      "caption": "simulated prices · drag the leverage and watch the red line",
+      "featured": true
+    },
+    {
+      "company": "Novis A.I",
+      "country": "gb",
+      "logo": "/logos/novis.png",
+      "url": "https://www.novis.ai",
+      "role": "Software Engineer",
+      "type": "Contract",
+      "location": "United Kingdom · Remote"
+    },
+    {
+      "company": "9jaPay",
+      "country": "gb",
+      "logo": "/logos/9japay.png",
+      "url": "https://9japay.com",
+      "role": "Software Engineer",
+      "type": "Full-time",
+      "location": "United Kingdom · Hybrid"
+    },
+    {
+      "company": "Ebhidhaa",
+      "country": "ng",
+      "role": "Software Engineer",
+      "type": "Full-time",
+      "location": "Nigeria · Remote"
+    },
+    {
+      "company": "AbangoHQ",
+      "country": "ng",
+      "logo": "/logos/abango.png",
+      "url": "https://www.abangohq.com",
+      "role": "Fullstack Engineer",
+      "type": "Contract",
+      "location": "Nigeria · Remote"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Your infrastructure has a memory problem",
+      "href": "https://www.brimble.io/blog/terraform-provider",
+      "date": "2026-12-01",
+      "summary": "Why we wrote a Terraform provider, and how it keeps deploys from happening when they shouldn’t."
+    },
+    {
+      "title": "We Stopped Pretending S3 Was a Disk",
+      "href": "https://www.brimble.io/blog/we-stopped-pretending-s3-was-a-disk",
+      "date": "2026-07-18",
+      "summary": "Three attempts at persistent volumes: GeeseFS, then JuiceFS, then a three-node CephFS cluster."
+    },
+    {
+      "title": "Sandboxing on Brimble",
+      "href": "https://www.brimble.io/blog/ai-agent-sandboxes",
+      "date": "2026-07-11",
+      "summary": "Running untrusted, AI-written code safely on bare metal with Nomad, gVisor and a small Go service."
+    },
+    {
+      "title": "Your Logs Were Never Ours to Keep",
+      "href": "https://www.brimble.io/blog/log-drains",
+      "date": "2026-07-04",
+      "summary": "Shipping log drains by generating Vector configs instead of building our own pipeline."
+    }
+  ],
+  "postsUrl": "https://www.brimble.io/blog",
+  "stack": [
+    {
+      "label": "Languages",
+      "items": [
+        {
+          "name": "Go",
+          "icon": "go"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        },
+        {
+          "name": "PHP",
+          "icon": "php"
+        }
+      ]
+    },
+    {
+      "label": "Building",
+      "items": [
+        {
+          "name": "React",
+          "icon": "react"
+        },
+        {
+          "name": "Next.js",
+          "icon": "nextjs"
+        },
+        {
+          "name": "Laravel",
+          "icon": "laravel"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "graphql"
+        },
+        {
+          "name": "gRPC"
+        }
+      ]
+    },
+    {
+      "label": "Data",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        },
+        {
+          "name": "MySQL",
+          "icon": "mysql"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "mongodb"
+        },
+        {
+          "name": "Redis",
+          "icon": "redis"
+        },
+        {
+          "name": "ClickHouse",
+          "icon": "clickhouse"
+        },
+        {
+          "name": "RabbitMQ",
+          "icon": "rabbitmq"
+        }
+      ]
+    },
+    {
+      "label": "Running",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "kubernetes"
+        },
+        {
+          "name": "Nomad",
+          "icon": "nomad"
+        },
+        {
+          "name": "Consul",
+          "icon": "consul"
+        },
+        {
+          "name": "Vault",
+          "icon": "vault"
+        },
+        {
+          "name": "Caddy",
+          "icon": "caddy"
+        },
+        {
+          "name": "Linux",
+          "icon": "linux"
+        }
+      ]
+    },
+    {
+      "label": "Watching",
+      "items": [
+        {
+          "name": "Prometheus",
+          "icon": "prometheus"
+        },
+        {
+          "name": "Grafana",
+          "icon": "grafana"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "X",
+      "href": "https://x.com/pipe_dev"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/muritala-david-ab8019189/"
+    },
+    {
+      "label": "Instantfind",
+      "href": "https://instantfind.me/ilerioluwa"
+    }
+  ]
+}

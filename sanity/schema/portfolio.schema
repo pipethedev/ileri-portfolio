@@ -1,0 +1,435 @@
+{
+  name: "portfolioProfile",
+  type: "object",
+  fields: [
+    {
+      name: "name",
+      type: "string"
+    },
+    {
+      name: "role",
+      type: "string"
+    },
+    {
+      name: "location",
+      type: "string"
+    },
+    {
+      name: "timeZone",
+      type: "string"
+    },
+    {
+      name: "timeZoneLabel",
+      type: "string"
+    },
+    {
+      name: "email",
+      type: "string"
+    },
+    {
+      name: "utcOffset",
+      type: "number"
+    },
+    {
+      name: "photo",
+      type: "image",
+      options: {
+        hotspot: true
+      }
+    },
+    {
+      name: "headline",
+      type: "text"
+    },
+    {
+      name: "intro",
+      type: "array",
+      of: [
+        {
+          type: "text"
+        }
+      ]
+    },
+    {
+      name: "offClock",
+      type: "text"
+    },
+    {
+      name: "offClockNote",
+      type: "text"
+    },
+    {
+      name: "offClockLead",
+      type: "text"
+    },
+    {
+      name: "featuredIntro",
+      type: "text"
+    }
+  ]
+}
+
+{
+  name: "portfolioRole",
+  type: "object",
+  fields: [
+    {
+      name: "company",
+      type: "string"
+    },
+    {
+      name: "role",
+      type: "string"
+    },
+    {
+      name: "type",
+      type: "string"
+    },
+    {
+      name: "location",
+      type: "string"
+    },
+    {
+      name: "country",
+      type: "string"
+    },
+    {
+      name: "period",
+      type: "string"
+    },
+    {
+      name: "logo",
+      type: "image"
+    },
+    {
+      name: "url",
+      type: "url"
+    },
+    {
+      name: "summary",
+      type: "text"
+    },
+    {
+      name: "diagram",
+      type: "string",
+      options: {
+        list: [
+          "ledger",
+          "market",
+          "deploy"
+        ]
+      }
+    },
+    {
+      name: "caption",
+      type: "string"
+    },
+    {
+      name: "featured",
+      type: "boolean"
+    }
+  ]
+}
+
+{
+  name: "portfolioPost",
+  type: "object",
+  fields: [
+    {
+      name: "title",
+      type: "string"
+    },
+    {
+      name: "href",
+      type: "url"
+    },
+    {
+      name: "date",
+      type: "date"
+    },
+    {
+      name: "summary",
+      type: "text"
+    }
+  ]
+}
+
+{
+  name: "portfolioTool",
+  type: "object",
+  fields: [
+    {
+      name: "name",
+      type: "string"
+    },
+    {
+      name: "icon",
+      type: "string"
+    }
+  ]
+}
+
+{
+  name: "portfolioStack",
+  type: "object",
+  fields: [
+    {
+      name: "label",
+      type: "string"
+    },
+    {
+      name: "items",
+      type: "array",
+      of: [
+        {
+          type: "portfolioTool"
+        }
+      ]
+    }
+  ]
+}
+
+{
+  name: "portfolioLink",
+  type: "object",
+  fields: [
+    {
+      name: "label",
+      type: "string"
+    },
+    {
+      name: "href",
+      type: "url"
+    }
+  ]
+}
+
+{
+  name: "portfolioOpening",
+  type: "object",
+  fields: [
+    {
+      name: "clip",
+      type: "url"
+    },
+    {
+      name: "clipTitle",
+      type: "string"
+    },
+    {
+      name: "shout",
+      type: "string"
+    },
+    {
+      name: "caption",
+      type: "string"
+    },
+    {
+      name: "hint",
+      type: "string"
+    },
+    {
+      name: "audio",
+      type: "file"
+    },
+    {
+      name: "paperBall",
+      type: "image"
+    },
+    {
+      name: "paperSheet",
+      type: "image"
+    }
+  ]
+}
+
+{
+  name: "portfolioPlayer",
+  type: "object",
+  fields: [
+    {
+      name: "name",
+      type: "string"
+    },
+    {
+      name: "label",
+      type: "string"
+    },
+    {
+      name: "skin",
+      type: "string"
+    },
+    {
+      name: "hair",
+      type: "string"
+    },
+    {
+      name: "number",
+      type: "number"
+    },
+    {
+      name: "move",
+      type: "string",
+      options: {
+        list: [
+          "cold",
+          "juggle",
+          "pump"
+        ]
+      }
+    }
+  ]
+}
+
+{
+  name: "portfolioCopy",
+  type: "object",
+  fields: [
+    {
+      name: "work",
+      type: "string"
+    },
+    {
+      name: "writing",
+      type: "string"
+    },
+    {
+      name: "stack",
+      type: "string"
+    },
+    {
+      name: "offClock",
+      type: "string"
+    },
+    {
+      name: "contact",
+      type: "string"
+    },
+    {
+      name: "allPosts",
+      type: "string"
+    },
+    {
+      name: "readPost",
+      type: "string"
+    },
+    {
+      name: "workNote",
+      type: "string"
+    },
+    {
+      name: "squadNote",
+      type: "string"
+    },
+    {
+      name: "footerStatus",
+      type: "string"
+    },
+    {
+      name: "emailLink",
+      type: "string"
+    },
+    {
+      name: "locationSticker",
+      type: "string"
+    },
+    {
+      name: "spoilersSticker",
+      type: "string"
+    }
+  ]
+}
+
+{
+  name: "portfolioSeo",
+  type: "object",
+  fields: [
+    {
+      name: "title",
+      type: "text"
+    },
+    {
+      name: "description",
+      type: "text"
+    }
+  ]
+}
+
+{
+  name: "portfolio",
+  type: "document",
+  title: "Portfolio",
+  fields: [
+    {
+      name: "title",
+      type: "string",
+      hidden: true,
+      initialValue: "Ileri’s portfolio"
+    },
+    {
+      name: "profile",
+      type: "portfolioProfile"
+    },
+    {
+      name: "roles",
+      type: "array",
+      of: [
+        {
+          type: "portfolioRole"
+        }
+      ]
+    },
+    {
+      name: "posts",
+      type: "array",
+      of: [
+        {
+          type: "portfolioPost"
+        }
+      ]
+    },
+    {
+      name: "postsUrl",
+      type: "url"
+    },
+    {
+      name: "stack",
+      type: "array",
+      of: [
+        {
+          type: "portfolioStack"
+        }
+      ]
+    },
+    {
+      name: "links",
+      type: "array",
+      of: [
+        {
+          type: "portfolioLink"
+        }
+      ]
+    },
+    {
+      name: "opening",
+      type: "portfolioOpening"
+    },
+    {
+      name: "squad",
+      type: "array",
+      of: [
+        {
+          type: "portfolioPlayer"
+        }
+      ]
+    },
+    {
+      name: "copy",
+      type: "portfolioCopy"
+    },
+    {
+      name: "seo",
+      type: "portfolioSeo"
+    }
+  ]
+}

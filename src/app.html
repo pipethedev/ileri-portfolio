@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<meta name="color-scheme" content="light dark" />
+		<link rel="preconnect" href="https://tenor.com" />
+		<link rel="preconnect" href="https://media.tenor.com" />
+		<script>
+			// Set the theme before first paint, and mark the document as scripted so
+			// entrance animations only hide content when they can also reveal it.
+			(function () {
+				var root = document.documentElement;
+				var theme;
+				try {
+					theme = localStorage.getItem('theme');
+				} catch (e) {}
+				if (theme !== 'light' && theme !== 'dark') {
+					theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				}
+				root.dataset.theme = theme;
+				root.classList.add('js');
+
+				// The page holds its entrance until the paper opening has been
+				// scrolled through (Unfold.svelte lifts this). If scripts never
+				// get that far, lift it anyway so nothing stays hidden.
+				root.classList.add('intro-on');
+				setTimeout(function () {
+					if (!window.__unfold) root.classList.remove('intro-on');
+				}, 5000);
+			})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>
