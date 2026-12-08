@@ -9,7 +9,7 @@
 
 ## Summary
 
-Self-taught software engineer with six years of experience. Work spans a cloud platform, a trading engine, and banking systems used by millions of people, mostly in Go and TypeScript. Prefers owning a problem from the first sketch to production.
+Self-taught software engineer with six years of experience. Work spans a cloud platform, a trading engine, and banking systems used by millions of people, mostly in Go and TypeScript. Prefers owning a problem from the first sketch to production. Loved math first — represented school in almost every competition entered — and studied Computer Science at Landmark University.
 
 ## Work
 

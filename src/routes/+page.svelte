@@ -7,6 +7,7 @@
 	import Unfold from '#lib/components/Unfold.svelte';
 	import PaperDefs from '#lib/components/PaperDefs.svelte';
 	import Pipe from '#lib/components/Pipe.svelte';
+	import Tape from '#lib/components/Tape.svelte';
 	import Squad from '#lib/components/Squad.svelte';
 	import Sticker from '#lib/components/Sticker.svelte';
 	import ThemeToggle from '#lib/components/ThemeToggle.svelte';
@@ -322,6 +323,15 @@
 					<Squad players={data.content.squad} />
 					<p class="chels hidden sm:block" aria-hidden="true"><span class="whitespace-pre-line">{copy.squadNote}</span></p>
 				</div>
+			</div>
+		</section>
+
+		<section class="mt-20">
+			<div use:reveal class="reveal relative mb-5">
+				{@render label('On the tape deck', 'tape deck')}
+			</div>
+			<div use:reveal={80} class="reveal">
+				<Tape />
 			</div>
 		</section>
 

@@ -154,6 +154,12 @@
 		else audio?.pause();
 	});
 
+	// Tapping the ball opens it. Unlike scrolling, a tap is a gesture browsers
+	// accept, so the commentary can start the moment the sheet comes flat.
+	function openUp() {
+		scrollTo({ top: range * 0.47, behavior: 'smooth' });
+	}
+
 	// Once the paper is on its way out, the page below may make its entrance.
 	$effect(() => {
 		window.__unfold = true;
@@ -209,8 +215,13 @@
 			/>
 		</div>
 
+		{#if progress < 0.12}
+			<button type="button" class="tap" aria-label="Open the paper" onclick={openUp}></button>
+		{/if}
+
 		<p class="hint" style="opacity: {1 - ramp(progress, 0.01, 0.08)}" aria-hidden="true">
 			{content.hint}
+			<span class="or">or tap the paper</span>
 			<svg viewBox="0 0 24 40" fill="none">
 				<path d="M12 2c-5 10 6 16 0 34m0 0-7-8m7 8 7-7" />
 			</svg>
@@ -356,6 +367,24 @@
 		font-weight: 600;
 		color: var(--muted);
 		rotate: -3deg;
+	}
+
+	.hint .or {
+		font-size: 1.05rem;
+		font-weight: 500;
+		color: var(--faint);
+	}
+
+	/* An invisible button over the ball: the whole thing is the target. */
+	.tap {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		width: min(60vw, 20rem);
+		aspect-ratio: 1;
+		border-radius: 50%;
+		translate: -50% -50%;
+		cursor: pointer;
 	}
 
 	.hint svg {

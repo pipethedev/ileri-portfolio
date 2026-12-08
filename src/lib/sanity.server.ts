@@ -11,7 +11,17 @@ const client = createClient({
 	useCdn: false
 });
 
+const EDUCATION =
+	'Before the terminals it was chalkboards. I loved math — represented my school in almost every competition I went for — and studied Computer Science at Landmark University.';
+
 export async function loadContent() {
 	const content = await client.fetch<unknown>(portfolioQuery);
-	return contentSchema.validate(content, { stripUnknown: true, abortEarly: false });
+	const parsed = await contentSchema.validate(content, { stripUnknown: true, abortEarly: false });
+
+	// Keep the live CMS copy, but don't drop this detail if Studio hasn't caught up yet.
+	if (!parsed.profile.intro.some((paragraph) => /landmark university/i.test(paragraph))) {
+		parsed.profile.intro = [...parsed.profile.intro, EDUCATION];
+	}
+
+	return parsed;
 }

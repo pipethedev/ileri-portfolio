@@ -31,5 +31,35 @@ export const variables = defineEnvVars({
 				.optional()
 				.validateSync(value),
 		description: 'Canonical site origin used for SEO, sitemap, and Open Graph URLs.'
+	},
+	SPOTIFY_CLIENT_ID: {
+		public: false,
+		schema: (value) =>
+			Yup.string()
+				.trim()
+				.transform((next) => next || undefined)
+				.optional()
+				.validateSync(value),
+		description: 'Spotify app client id for the on-air radio.'
+	},
+	SPOTIFY_CLIENT_SECRET: {
+		public: false,
+		schema: (value) =>
+			Yup.string()
+				.trim()
+				.transform((next) => next || undefined)
+				.optional()
+				.validateSync(value),
+		description: 'Spotify app client secret for the on-air radio.'
+	},
+	SPOTIFY_REFRESH_TOKEN: {
+		public: false,
+		schema: (value) =>
+			Yup.string()
+				.trim()
+				.transform((next) => next || undefined)
+				.optional()
+				.validateSync(value),
+		description: 'Spotify refresh token with user-read-currently-playing and user-read-recently-played.'
 	}
 });
